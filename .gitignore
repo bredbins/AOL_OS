@@ -1,0 +1,5 @@
+*.pt
+*.ndjson
+train/
+val/
+__pycache__/
