@@ -26,3 +26,4 @@
 | Sinkronisasi (queue, semaphore, lock) | `run_concurrent`, `run_parallel` |
 | Penanganan kegagalan (OOM, data rusak, flag/fallback) | `parts/07_exp3_kegagalan.py`, `run_task`, `SafeImageFolder` |
 "# AOL_OS" 
+"# AOL_OS" 
